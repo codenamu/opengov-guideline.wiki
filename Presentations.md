@@ -8,7 +8,7 @@
 ## 열린 데이터 정의하기 및 측정하기
 ## Defining and measuring Open Data
 
-Authors: Etienne Baqué Derek Dohler
+Authors: Etienne Baqué Derek Dohler
 
 Date: 28th of April 2014
 
@@ -36,3 +36,10 @@ http://opendataresearch.org/sites/default/files/posts/Common%20Assessment%20Work
 - http://www.opendataresearch.org
 - http://www.webfoundation.org
 - http://www.thegovlab.org
+
+TODO:
+1. 보고서를 요약해서 기준들을 정리하자...
+2. 열린 데이터의 라이선스에 대해 이야기....
+3. 프로젝트 운영 방식? 
+
+프레임셋으로 싸서 검색에 걸리지 않는 문제도 지적하자.
