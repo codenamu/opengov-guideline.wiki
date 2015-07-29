@@ -1,5 +1,5 @@
-Open Data Barometer 2014
-Technical Assessment ­ Research Handbook
+# Open Data Barometer 2014
+# Technical Assessment ­ Research Handbook
 
 http://www.opendatabarometer.org/assets/survey/OpenDataBarometer2014-ResearchHandbook.pdf
 
@@ -27,7 +27,7 @@ i) Was it easy to find information on this dataset?
 j) Are data URIs provided for key elements in the dataset?
 
 
-Datasets
+## Datasets
 - D1. Map Data (full coverage of the country)
 - D2. Land Ownership Data
 - D3. Question intentionally left blank
@@ -55,7 +55,7 @@ http://en.wikipedia.org/wiki/List_of_company_registers
 - D16. Public contracting data
 
 
-### datasets
+## datasets
 
 - D1 - Map
 - D2 - Land
@@ -75,7 +75,7 @@ http://en.wikipedia.org/wiki/List_of_company_registers
 - D16 - Contracts
 
 
-isOpen
+## criteria
 - a - Exists
 - b - Available
 - c - MachineReadable
@@ -86,3 +86,4 @@ isOpen
 - h - Sustainable
 - i - Discoverable
 - j - Linked
+
