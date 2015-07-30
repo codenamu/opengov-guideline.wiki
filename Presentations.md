@@ -37,9 +37,18 @@ http://opendataresearch.org/sites/default/files/posts/Common%20Assessment%20Work
 - http://www.webfoundation.org
 - http://www.thegovlab.org
 
-TODO:
+## TODO:
+
 1. 보고서를 요약해서 기준들을 정리하자...
 2. 열린 데이터의 라이선스에 대해 이야기....
 3. 프로젝트 운영 방식? 
 
-프레임셋으로 싸서 검색에 걸리지 않는 문제도 지적하자.
+* 프레임셋으로 싸서 검색에 걸리지 않는 문제도 지적하자.
+
+## 요약 대상 보고서
+
+- [열린 데이터 정의하기 및 측정하기 Defining and measuring Open Data - Transparency International Georgia](http://www.transparency.ge/sites/default/files/post_attachments/Defining%20and%20Measuring%20Open%20Data%20-%202014.pdf)
+- [열린 데이터 평가를 위한 일반 방식을 향해서: 워크숍 보고서 및 초안 프레임워크](http://opendataresearch.org/sites/default/files/posts/Common%20Assessment%20Workshop%20Report.pdf)
+- [Open Data Barometer 2014 Technical Assessment ­Research Handbook](http://www.opendatabarometer.org/assets/survey/OpenDataBarometer2014-ResearchHandbook.pdf)
+
+
