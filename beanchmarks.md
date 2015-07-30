@@ -3,47 +3,59 @@
 
 http://www.opendatabarometer.org/assets/survey/OpenDataBarometer2014-ResearchHandbook.pdf
 
+## 질문 항목
 
-a) Does the data exist?
-데이터를 이 국가에서 수집된 것이 아니거나 전국 차원에서 수집하지 않았다면 대답은 아니오다.
+- ㄱ) 데이터가 존재하는가?: 데이터를 이 국가에서 수집된 것이 아니거나 전국 차원에서 수집하지 않았다면 대답은 아니오다.
+- ㄴ) 어떠한 형태든 정부가 인터넷에 공개하여 사용할 수 있는가? 당신이 찾은 데이터는 정부 관할의 출처이어야 한다. 
+- ㄷ) 데이터셋을 기계가 읽을 수 있는 형식으로 제공하는가?
+- ㄹ) 기계가 읽을 수 있는 형식의 데이터를 대량으로 사용할 수 있는가?
+- ㅁ) 데이터셋을 무료로 사용할 수 있는가?
+- ㅂ) 데이터 라이선스에 자유로운 사용을 명시하고 있는가?
+- ㅅ) 공개되어 있는 이 데이터셋이 자속적으로 제공되는가?
+- ㅇ) 이 데이터셋에서 정보를 찾기 쉬웠는가?
+- ㅈ) 데이터셋의 키 항목에 대한 데이터 uri가 있는가?
 
-b) Is it available online from government in any form?
-어떠한 형태든 정부가 인터넷에 공개하여 사용할 수 있는가?
-당신이 찾은 데이터는 정부 관할의 출처이어야 한다. 
+## questions
 
-c) Is the dataset provided in machine readable formats?
-데이터셋을 기계가 읽을 수 있는 형식으로 제공하는가?
+- a) Does the data exist?
+- b) Is it available online from government in any form?
+- c) Is the dataset provided in machine readable formats?
+- d) Is the machine readable data available in bulk?
+- e) Is the dataset available free of charge?
+- f) Is the data openly licensed?
+- h) Is the publication of this dataset sustainable?
+- i) Was it easy to find information on this dataset?
+- j) Are data URIs provided for key elements in the dataset?
 
-d) Is the machine readable data available in bulk?
-대량으로 사용할 수 있는가?
+## 데이터셋
 
-f) Is the data openly licensed?
-데이터 사용 권한을 정의했고 완전한 공개인가?
-
-h) Is the publication of this dataset sustainable?
-
-i) Was it easy to find information on this dataset?
-
-j) Are data URIs provided for key elements in the dataset?
+- D1 - 지도
+- D2 - 토지 소유
+- D3 - -
+- D4 - 통계
+- D5 - 예산
+- D6 - 지출
+- D7 - 회사 법인 등록
+- D8 - 법
+- D9 - 교통
+- D10 - 무역
+- D11 - 건강
+- D12 - 교육
+- D13 - 범죄
+- D14 - 환경
+- D15 - 선거
+- D16 - 계약
 
 
 ## Datasets
+
 - D1. Map Data (full coverage of the country)
 - D2. Land Ownership Data
 - D3. Question intentionally left blank
 - D4. National Statistics
 - D5. Detailed government budget
-
-Research tips:
-The Open Budget Survey (not universal coverage) regularly assesses whether budget data is available from a government http://survey.internationalbudget.org/.
-
 - D6. Detailed data on government spend
 - D7. Company register
-
-Research tips:
-The Wikipedia list of company registrars by country may prove useful in research:
-http://en.wikipedia.org/wiki/List_of_company_registers
-
 - D8. Legislation
 - D9. Public transport timetables
 - D10. International trade data
@@ -59,8 +71,8 @@ http://en.wikipedia.org/wiki/List_of_company_registers
 
 - D1 - Map
 - D2 - Land
-- D4 - Census
 - D3 --
+- D4 - Census
 - D5 - Budget
 - D6 - Spend
 - D7 - Company
@@ -86,4 +98,6 @@ http://en.wikipedia.org/wiki/List_of_company_registers
 - h - Sustainable
 - i - Discoverable
 - j - Linked
+
+
 
