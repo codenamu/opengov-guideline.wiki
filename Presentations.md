@@ -12,6 +12,7 @@
 
 ## 참고 가이드라인
 
+- [Open Government Initiative - the White House](https://www.whitehouse.gov/open/)
 - [열린 정의](http://opendefinition.org/od/2.0/ko/)
 - [열린 데이터 정의하기 및 측정하기 Defining and measuring Open Data - Transparency International Georgia](http://www.transparency.ge/sites/default/files/post_attachments/Defining%20and%20Measuring%20Open%20Data%20-%202014.pdf)
 - [열린 데이터 평가를 위한 일반 방식을 향해서: 워크숍 보고서 및 초안 프레임워크](http://opendataresearch.org/sites/default/files/posts/Common%20Assessment%20Workshop%20Report.pdf)
@@ -49,5 +50,4 @@
 4. 분야별 평가자 선정 및 평가 진행, 분야별 간략 보고서 정리
 5. 2차 분야별 보고서 기반 평가 기준 논의
 6. 최종 정리
-
 
