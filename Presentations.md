@@ -20,6 +20,7 @@
 - [오픈 데이터 핸드북](http://opendatahandbook.org/guide/ko/how-to-open-up-data/)
 - [ODI Open Data Certificate](https://certificates.theodi.org/)
 - W3C Working Draft - [Publishing Open Government Data](http://www.w3.org/TR/gov-data/)
+- [ODI Guides](http://theodi.org/guides/)
 
 ### 열린 데이터 정의하기 및 측정하기 | Defining and measuring Open Data
 
