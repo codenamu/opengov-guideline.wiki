@@ -19,6 +19,7 @@
 - [Open Data Barometer 2014 Technical Assessment ­Research Handbook](http://www.opendatabarometer.org/assets/survey/OpenDataBarometer2014-ResearchHandbook.pdf)
 - [오픈 데이터 핸드북](http://opendatahandbook.org/guide/ko/how-to-open-up-data/)
 - [ODI Open Data Certificate](https://certificates.theodi.org/)
+- W3C Working Draft - [Publishing Open Government Data](http://www.w3.org/TR/gov-data/)
 
 ### 열린 데이터 정의하기 및 측정하기 | Defining and measuring Open Data
 
@@ -50,4 +51,3 @@
 4. 분야별 평가자 선정 및 평가 진행, 분야별 간략 보고서 정리
 5. 2차 분야별 보고서 기반 평가 기준 논의
 6. 최종 정리
-
