@@ -17,6 +17,7 @@
 - [열린 데이터 정의하기 및 측정하기 Defining and measuring Open Data - Transparency International Georgia](http://www.transparency.ge/sites/default/files/post_attachments/Defining%20and%20Measuring%20Open%20Data%20-%202014.pdf)
 - [열린 데이터 평가를 위한 일반 방식을 향해서: 워크숍 보고서 및 초안 프레임워크](http://opendataresearch.org/sites/default/files/posts/Common%20Assessment%20Workshop%20Report.pdf)
 - [Open Data Barometer 2014 Technical Assessment ­Research Handbook](http://www.opendatabarometer.org/assets/survey/OpenDataBarometer2014-ResearchHandbook.pdf)
+- [Open Data Readiness Assessment](http://opendatatoolkit.worldbank.org/en/odra.html)
 - [오픈 데이터 핸드북](http://opendatahandbook.org/guide/ko/how-to-open-up-data/)
 - [ODI Open Data Certificate](https://certificates.theodi.org/)
 - W3C Working Draft - [Publishing Open Government Data](http://www.w3.org/TR/gov-data/)
