@@ -41,7 +41,7 @@
 ### 오픈 데이터 핸드북
 
 - 문서: http://opendatahandbook.org/guide/ko/how-to-open-up-data/
-- 기관: [OKFN](https://okfn.org)
+- 기관: [Open Knowledge](https://okfn.org/)
 
 
 
